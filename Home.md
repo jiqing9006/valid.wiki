@@ -11,7 +11,7 @@ $validators = [
     'reason'   => 'r'
 ];
 
-if ($err = Valid::is_valid($validators,$this->param)) {
+if ($err = Jq\Valid::is_valid($validators,$this->param)) {
     $this->json->setErr(10001,$err);
     $this->json->Send();
 }
